@@ -1,0 +1,100 @@
+/* AgroGuide AI Modern Startup UI */
+
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #56ab2f, #a8e063);
+    min-height: 100vh;
+}
+
+/* Navbar */
+
+.navbar {
+    background: rgba(0,0,0,0.7);
+    color: white;
+    padding: 15px 30px;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+/* Container */
+
+.container {
+    max-width: 500px;
+    margin: 40px auto;
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.2);
+}
+
+/* Headings */
+
+h2 {
+    text-align: center;
+    color: #2e7d32;
+}
+
+/* Inputs */
+
+input, textarea, select {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    margin-bottom: 15px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+    font-size: 14px;
+}
+
+/* Buttons */
+
+button {
+    width: 100%;
+    background: linear-gradient(135deg, #2e7d32, #66bb6a);
+    color: white;
+    border: none;
+    padding: 12px;
+    font-size: 16px;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: linear-gradient(135deg, #1b5e20, #4caf50);
+}
+
+/* Links */
+
+a {
+    display: block;
+    text-align: center;
+    margin-top: 15px;
+    color: #2e7d32;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+/* Dashboard cards */
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 15px;
+    border-radius: 10px;
+    text-align: center;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* AI Response */
+
+.response-box {
+    background: #f1f8e9;
+    padding: 20px;
+    border-radius: 8px;
+    margin-top: 15px;
+    border-left: 5px solid #4caf50;
+}

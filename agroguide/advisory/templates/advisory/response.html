@@ -1,0 +1,33 @@
+{% extends 'advisory/base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+<h2>AI Advice</h2>
+
+<div class="response-box">
+
+{{ response|linebreaks }}
+
+</div>
+
+<a href="/dashboard/">
+<button>Back to Dashboard</button>
+</a>
+
+</div>
+
+{% endblock %}
+
+{% comment %} {% extends 'advisory/base.html' %}
+
+{% block content %}
+
+<h2>AI Advice</h2>
+
+<p>{{ response }}</p>
+
+<a href="/dashboard/">Back</a>
+
+{% endblock %} {% endcomment %}

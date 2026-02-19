@@ -1,0 +1,27 @@
+{% extends 'advisory/base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+<h2>Disease Detection Result</h2>
+
+<div class="response-box">
+
+<h3>Disease:</h3>
+<p>{{ disease }}</p>
+
+<h3>Treatment Recommendation:</h3>
+<p>{{ treatment }}</p>
+
+</div>
+
+<a href="/upload/">
+
+<button>Upload Another Image</button>
+
+</a>
+
+</div>
+
+{% endblock %}

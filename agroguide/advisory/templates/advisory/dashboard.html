@@ -1,0 +1,43 @@
+{% extends 'advisory/base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+<h2>Dashboard</h2>
+
+<div class="card">
+<h3>Ask AI Crop Advice</h3>
+<a href="/ask/"><button>Ask Question</button></a>
+</div>
+
+<div class="card">
+
+<h3>Upload Crop Image</h3>
+
+<a href="/upload/">
+<button>Upload Image for Disease Detection</button>
+</a>
+
+</div>
+
+<div class="card">
+<h3>Logout</h3>
+<a href="/logout/"><button>Logout</button></a>
+</div>
+
+</div>
+
+{% endblock %}
+
+{% comment %} {% extends 'advisory/base.html' %}
+
+{% block content %}
+
+<h2>Dashboard</h2>
+
+<a href="/ask/">Ask AI</a>
+
+<a href="/logout/">Logout</a>
+
+{% endblock %} {% endcomment %}

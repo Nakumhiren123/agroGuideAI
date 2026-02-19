@@ -1,0 +1,43 @@
+{% extends 'advisory/base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+<h2>Farmer Login</h2>
+
+<form method="post">
+
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button type="submit">Login</button>
+
+</form>
+
+<a href="/register/">Create Account</a>
+
+</div>
+
+{% endblock %}
+
+{% comment %} {% extends 'advisory/base.html' %}
+
+{% block content %}
+
+<h2>Login</h2>
+
+<form method="post">
+
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button type="submit">Login</button>
+
+</form>
+
+<a href="/register/">Register</a>
+
+{% endblock %} {% endcomment %}

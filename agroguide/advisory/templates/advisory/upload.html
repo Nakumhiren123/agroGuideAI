@@ -1,0 +1,21 @@
+{% extends 'advisory/base.html' %}
+
+{% block content %}
+
+<div class="container">
+
+<h2>Upload Crop Image</h2>
+
+<form method="post" enctype="multipart/form-data">
+
+{% csrf_token %}
+
+{{ form.as_p }}
+
+<button type="submit">Predict Disease</button>
+
+</form>
+
+</div>
+
+{% endblock %}
